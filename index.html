@@ -3,8 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MemoryTrash - Windows 메모리 모니터 및 정리 도구</title>
-<meta name="description" content="CPU, 메모리, GPU 사용량을 실시간으로 보여주고 메모리를 정리하는 Windows용 도구, MemoryTrash.">
+<title>컴퓨터 느릴 때 메모리 정리하는 법 - MemoryTrash(메모리트래시)</title>
+<meta name="description" content="컴퓨터가 느릴 때 어떤 프로그램이 메모리를 많이 쓰는지 확인하고 바로 정리하세요. 윈도우용 메모리 정리·사용량 모니터 프로그램 MemoryTrash.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="컴퓨터 느릴 때 메모리 정리하는 법 - MemoryTrash(메모리트래시)">
+<meta property="og:description" content="컴퓨터가 느릴 때 어떤 프로그램이 메모리를 많이 쓰는지 확인하고 바로 정리하세요. 윈도우용 메모리 정리·사용량 모니터 프로그램 MemoryTrash.">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 132 44'%3E%3Crect x='2' y='4' width='128' height='36' rx='6' fill='%235fbd91'/%3E%3Crect x='14' y='10' width='15' height='17' fill='%239899ab'/%3E%3Crect x='52' y='10' width='15' height='17' fill='%239899ab'/%3E%3Crect x='90' y='10' width='15' height='17' fill='%239899ab'/%3E%3Crect x='34' y='32' width='64' height='6' fill='%23ecdc6a'/%3E%3C/svg%3E">
 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
@@ -39,6 +43,7 @@ details{border-bottom:1px solid #2c3137;padding:20px 0}summary{cursor:pointer;fo
 @media(max-width:640px){.spec{grid-template-columns:1fr;gap:4px}h1{font-size:38px!important;letter-spacing:-1px!important}.sec h2{font-size:28px}.fact{border-right:0}}
 </style>
 
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MemoryTrash", "alternateName": "메모리트래시", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "description": "컴퓨터가 느릴 때 어떤 프로그램이 메모리를 많이 쓰는지 확인하고 바로 정리하세요. 윈도우용 메모리 정리·사용량 모니터 프로그램 MemoryTrash.", "downloadUrl": "https://github.com/kimkimkim133/memorytrash/releases/download/memorytrash/MemoryTrash.exe", "inLanguage": "ko"}</script>
 </head>
 <body>
 
@@ -48,14 +53,14 @@ details{border-bottom:1px solid #2c3137;padding:20px 0}summary{cursor:pointer;fo
 <svg width="46" height="16" viewBox="0 0 132 44" aria-hidden="true"><rect x="2" y="4" width="128" height="36" rx="6" fill="#5fbd91" stroke="#0f1114" stroke-width="3"/><rect x="14" y="10" width="15" height="17" rx="2" fill="#9899ab"/><rect x="33" y="10" width="15" height="17" rx="2" fill="#9899ab"/><rect x="52" y="10" width="15" height="17" rx="2" fill="#9899ab"/><rect x="71" y="10" width="15" height="17" rx="2" fill="#9899ab"/><rect x="90" y="10" width="15" height="17" rx="2" fill="#9899ab"/><rect x="109" y="10" width="12" height="17" rx="2" fill="#9899ab"/><rect x="34" y="32" width="64" height="6" fill="#ecdc6a"/></svg>
 <strong style="font-size:20px">MemoryTrash</strong>
 </div>
-<div><a href="#features">기능</a><a href="#how">작동 방식</a><a href="#safety">안전과 개인정보</a><a href="#spec">사양</a><a href="#faq">FAQ</a><a href="#download" style="color:#5fbd91;font-weight:700">다운로드</a></div>
+<div><a href="#guide">메모리 정리하는 법</a><a href="#features">기능</a><a href="#how">작동 방식</a><a href="#safety">안전과 개인정보</a><a href="#spec">사양</a><a href="#faq">FAQ</a><a href="#download" style="color:#5fbd91;font-weight:700">다운로드</a></div>
 </div></div></div>
 
 <div class="w">
 <div style="display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding:80px 0 96px">
 <div style="flex:1 1 400px">
 <p class="lbl">WINDOWS 시스템 모니터 · 메모리 정리</p>
-<h1 style="font-size:54px;line-height:1.2;margin:0 0 20px;letter-spacing:-1.8px">내 PC가 왜 느린지<br><span style="color:#5fbd91">한눈에 보고 바로 정리</span></h1>
+<h1 style="font-size:54px;line-height:1.2;margin:0 0 20px;letter-spacing:-1.8px">컴퓨터가 느릴 때<br><span style="color:#5fbd91">메모리를 한눈에 보고 바로 정리</span></h1>
 <p class="lead" style="margin-bottom:32px">MemoryTrash는 CPU, 메모리, GPU 사용량을 실시간으로 보여주고, 자원을 많이 쓰는 프로그램을 작업 관리자처럼 찾아 정리하는 Windows용 도구입니다.</p>
 <a class="btn" href="#download" style="background:#5fbd91;color:#11161a">Windows용 다운로드</a>
 <a class="btn ghost" href="#features" style="margin-left:8px">기능 살펴보기</a>
@@ -97,6 +102,19 @@ details{border-bottom:1px solid #2c3137;padding:20px 0}summary{cursor:pointer;fo
 <video src="memorytrash_demo.mp4" controls muted loop playsinline preload="metadata" aria-label="MemoryTrash 사용 시연 영상" style="display:block;width:100%;height:auto"></video>
 </div>
 <p class="note" style="margin-top:12px">예시 영상입니다. 화면 구성은 실제 프로그램과 같고, 숫자와 프로그램 이름은 설명을 위한 예시입니다.</p>
+</div>
+
+<div class="sec" id="guide">
+<p class="lbl">컴퓨터 느릴 때</p>
+<h2>메모리 정리하는 법</h2>
+<p class="lead">컴퓨터가 갑자기 느려졌다면 대부분 메모리(RAM)가 부족하거나, 일부 프로그램이 너무 많이 쓰고 있기 때문입니다. 아래 순서대로 확인해 보세요.</p>
+<div class="grid">
+<div class="card"><h3>1. 많이 쓰는 프로그램 찾기</h3><p>Ctrl + Shift + Esc로 작업 관리자를 열고 메모리 열을 눌러 정렬하면 사용량이 많은 프로그램이 위에 나옵니다. MemoryTrash를 쓰면 색이 진할수록 사용량이 많아 한눈에 구분됩니다.</p></div>
+<div class="card"><h3>2. 쓰지 않는 프로그램 종료</h3><p>브라우저 탭이 많거나 켜 두고 잊은 프로그램이 있다면 닫아 주세요. 저장하지 않은 작업이 있는지 먼저 확인하세요.</p></div>
+<div class="card"><h3>3. 시작 프로그램 줄이기</h3><p>작업 관리자의 시작 앱에서 부팅할 때 자동으로 켜지는 프로그램을 끄면, 켜자마자 메모리를 차지하는 일을 줄일 수 있습니다.</p></div>
+<div class="card"><h3>4. 메모리 정리와 재시작</h3><p>MemoryTrash의 메모리 정리로 사용 중이 아닌 메모리를 돌려받을 수 있습니다. 오래 켜 둔 컴퓨터는 재시작만으로도 눈에 띄게 나아지기도 합니다.</p></div>
+</div>
+<p class="note" style="margin-top:20px">그래도 자주 느려진다면 메모리 자체가 부족한 것일 수 있습니다. 그때는 메모리 증설을 고려해 보세요.</p>
 </div>
 
 <div class="sec" id="features">
